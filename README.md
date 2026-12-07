@@ -2,6 +2,10 @@
 
 # Laravel Go Typeform
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-typeform?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-typeform/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-typeform/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-typeform/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-typeform?style=flat-square)](LICENSE.md)
+
 [Typeform](https://www.typeform.com/developers/) API client for [Laravel for Go](https://go.laravel.com): forms, responses, webhooks, themes, images and workspaces.
 
 Go port of [jeffersongoncalves/laravel-typeform](https://github.com/jeffersongoncalves/laravel-typeform).
